@@ -1,5 +1,7 @@
 # dsh-ocr-free
 
+Verified with DeepSeek Harness `0.2.2-rc.5` (host startup and offline tests).
+
 Local OCR for [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness): read the text out of
 a screenshot, photo or scan **without the network and without an API key**.
 
